@@ -41,6 +41,6 @@ YT Uploader's use of information received from Google APIs adheres to the [Googl
 
 ## Contact
 
-[greenframes.studio@gmail.com](mailto:greenframes.studio@gmail.com)
+[hieubtcoltech@gmail.com](mailto:hieubtcoltech@gmail.com)
 
 [Home](README.md) · [Terms of Service](terms.md)
