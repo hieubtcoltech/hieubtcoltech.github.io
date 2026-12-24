@@ -26,6 +26,6 @@ You can stop at any time by disconnecting your channels and revoking access in y
 
 ## Contact
 
-[greenframes.studio@gmail.com](mailto:greenframes.studio@gmail.com)
+[hieubtcoltech@gmail.com](mailto:hieubtcoltech@gmail.com)
 
 [Home](README.md) · [Privacy Policy](privacy.md)
