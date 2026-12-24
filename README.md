@@ -41,6 +41,6 @@ Channel connections and upload history are stored on the computer running YT Upl
 
 - [Privacy Policy](privacy.md)
 - [Terms of Service](terms.md)
-- Contact: [greenframes.studio@gmail.com](mailto:greenframes.studio@gmail.com)
+- Contact: [hieubtcoltech@gmail.com](mailto:hieubtcoltech@gmail.com)
 
 *YT Uploader uses YouTube API Services. It is an independent tool and is not affiliated with or endorsed by YouTube or Google.*
